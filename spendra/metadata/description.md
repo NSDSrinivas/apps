@@ -1,34 +1,39 @@
 # App Store description
 
-- **Promotional text** (170 chars, editable without review): Track expenses, plan budgets and understand spending across iPhone, Mac and Apple Watch — with private iCloud sync across devices.
+- **Promotional text** (170 chars, editable without review): See what you’ve spent, what’s left in your budget and which bills are coming up. Open any spending group to see the purchases behind the total.
 - **Description:**
 
-Make everyday spending easier to see and easier to plan. Spendra is a focused expense tracker for recording purchases, setting a monthly budget and understanding where your money goes — across iPhone, iPad, Mac and Apple Watch.
+How much of this month’s budget is left, and which bills are still to come? Spendra keeps those answers together. Record a purchase when you make it, or enter a future payment and see it under Upcoming until it’s due.
 
-Free, always:
+### Follow the money
 
-- Add, edit, duplicate and delete unlimited expenses.
-- Organise records with categories, accounts, tags and notes.
-- See a clear dashboard and searchable history with useful filters.
-- Set an overall monthly budget and configure reminders.
-- Protect access with Face ID or other device authentication.
-- Create and restore versioned JSON backups, and delete your data at any time.
+Add an amount and categorise the expense. Open a spending group to see its categories, then follow a total down to the purchases behind it. If you spent £40 on groceries, you can find the entry again in History without scrolling through the whole month.
 
-Spendra Pro unlocks:
+### Plan next month
 
-- Unlimited receipt scanning with Apple Vision; three useful scans are complimentary.
-- Full Insights — weekly, monthly and yearly periods, comparisons, charts and category drill-down.
-- Recurring expenses with automatic posting, subscription detection, price-change insights and renewal reminders.
-- CSV export.
-- Quick add with Siri and App Intents, from the Mac menu bar, and on Apple Watch.
+Set a spending limit for the month and check how much you have left after each purchase. Track expenses in multiple currencies, with a separate view of spending in each currency.
 
-Spendra Pro is available as a monthly or annual auto-renewing subscription, or a one-time lifetime purchase. Pricing and any eligible introductory offer are shown in the app before you buy, and Restore Purchases is available from the paywall and Settings. If Pro lapses, existing records remain visible and editable, and JSON backup remains free. CSV export requires Spendra Pro.
+### Keep your records close
 
-Spendra syncs records through a private iCloud database. Apple Watch entries transfer to the paired iPhone through WatchConnectivity and then sync; availability depends on pairing and connection. Preferences remain device-local.
+Track unlimited expenses on iPhone, iPad and Mac. Sync through your private iCloud database, protect access with device authentication and make a backup you can restore. You can start without linking a bank account.
 
-Choose from the full ISO currency list. Spendra reports each currency separately and does not convert between currencies or provide exchange rates.
+### Go further with Spendra Pro
 
-Spendra requires no separate account, does not connect to banks and does not provide financial advice. Camera, device authentication, notifications, Siri, exports and WatchConnectivity depend on device capabilities, permissions and system support.
+- Scan a receipt and review the suggested details before saving. Your first three scans are included free.
+- Schedule recurring expenses, track subscriptions and set renewal reminders.
+- Explore weekly, monthly and yearly spending in Insights, compare periods and export expenses to CSV.
+- Add an expense with Siri, from the Mac menu bar or on your Apple Watch.
 
-- **Keywords** (100 chars, comma-separated, no spaces needed): money,manager,personal,bill,receipt,subscription,recurring,cash,account,calendar,private,monthly
-- **What's New / release notes for this version:** (not applicable for the first release)
+Choose a monthly or annual subscription, or buy lifetime access once. You can restore a purchase in Settings. Your existing expenses stay readable if your subscription ends.
+
+Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
+
+- **Keywords** (100 chars, comma-separated, no spaces needed): spending,receipt,scanner,money,manager,monthly,planner,recurring,payment,personal,cash,organiser,csv
+- **What's New / release notes for this version:**
+
+Spendra 1.2 brings your budget, upcoming payments and recent purchases together in a redesigned Spending view.
+
+- Open a spending group, choose a category and see the individual expenses behind its total.
+- Manage your monthly limit from Spending and see how much of your budget is left in the selected currency.
+- Start a search in the month you’re viewing in History, then broaden it to find an older purchase.
+- With Spendra Pro, explore spending by day, week or month in the redesigned Insights charts.

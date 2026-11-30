@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Spendra</title>
+<title>Spendra: Expense Tracker</title>
 <link rel="stylesheet" href="../style.css?v=20260910">
-<meta name="description" content="Explore Spendra, the everyday expense tracker.">
+<meta name="description" content="Track everyday expenses with Spendra. See what’s left in your monthly budget, plan upcoming bills and find past purchases.">
 <link rel="icon" href="../icon.png">
 </head>
 <body class="detail-spendra">
@@ -21,44 +21,46 @@
   </div>
 
   <h1>Spendra</h1>
-  <p class="tagline">Track spending and budgets, synced privately across your devices.</p>
+  <p class="tagline">See what you’ve spent, what’s left in your budget and which bills are coming up.</p>
 
   <div class="download-cta">
-    <a class="store-button" href="https://apps.apple.com/app/id6809037599">
+    <a class="store-button" href="https://apps.apple.com/gb/app/spendra/id6809037599">
       <svg viewBox="0 0 384 512" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76-19.7C63.3 141 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
       <span class="store-button-text">
         <small>Download on the</small>
         <strong>App Store</strong>
       </span>
     </a>
-    <p class="download-help">Available now. Free to download, with optional Spendra Pro purchases.</p>
+    <p class="download-help">Free to download, with optional Spendra Pro purchases.</p>
   </div>
 
-  <div class="screenshots">
-    <img src="metadata/screenshots/1.png" alt="Spendra screenshot: Dashboard showing monthly spending total and category breakdown">
-    <img src="metadata/screenshots/2.png" alt="Spendra screenshot: History list of expenses grouped by date">
-    <img src="metadata/screenshots/3.png" alt="Spendra screenshot: Insights showing monthly spending trends over time">
-    <img src="metadata/screenshots/4.png" alt="Spendra screenshot: Recurring expenses and subscription cost tracking">
+  <p id="gallery-title">Preview of Spendra 1.2</p>
+  <div class="screenshots" role="region" aria-labelledby="gallery-title" tabindex="0">
+    <img src="metadata/screenshots/en-GB/01-monthly-budget.png" width="1206" height="2622" alt="Monthly budget with £596.17 left of £2,000.">
+    <img src="metadata/screenshots/en-GB/02-receipt-review.png" width="1206" height="2622" alt="Receipt review with a suggested £8.70 expense and the matching receipt line.">
+    <img src="metadata/screenshots/en-GB/03-upcoming-bills.png" width="1206" height="2622" loading="lazy" alt="Upcoming expenses showing a £32.00 Community Fibre bill.">
+    <img src="metadata/screenshots/en-GB/04-subscriptions.png" width="1206" height="2622" loading="lazy" alt="Monthly estimates of £43.97 for subscriptions and £1,081.25 for other recurring expenses.">
+    <img src="metadata/screenshots/en-GB/05-spending-by-category.png" width="1206" height="2622" loading="lazy" alt="Spending by category chart comparing Housing, Utilities and Food &amp; Drinks.">
+    <img src="metadata/screenshots/en-GB/06-find-a-purchase.png" width="1206" height="2622" loading="lazy" alt="History search for Bramble Lane showing an £8.70 breakfast and a £3.80 flat white.">
   </div>
 
   <section>
     <h2>About</h2>
-    <p>Make everyday spending easier to see and easier to plan. Spendra is a focused expense tracker for recording purchases, setting a monthly budget and understanding where your money goes — across iPhone, iPad, Mac and Apple Watch.</p>
-    <p>Free, always: unlimited manual expense creation, editing, duplication and deletion; a clear dashboard and searchable history; an overall monthly budget and reminders; Face ID or other device authentication; versioned JSON backup and restore; and full access to delete your own records at any time.</p>
+    <p>Spendra helps you record purchases, set a monthly budget and see where your money goes. In the Spendra 1.2 preview, the redesigned Spending view brings your budget, upcoming payments and recent purchases together. Open a spending group, choose a category and see the purchases behind the total.</p>
+    <p>Track unlimited expenses for free on iPhone, iPad and Mac.</p>
     <ul>
-      <li>Add and organise expenses with categories, accounts, tags and notes.</li>
-      <li>See a clear dashboard and searchable history with filters for the details that matter.</li>
-      <li>Set an overall monthly budget, with reminders to help you stay on track.</li>
-      <li>Create and restore versioned JSON backups, and browse spending through calendar history.</li>
-      <li>Use Face ID privacy lock and manage reminders, appearance and local preferences from Settings.</li>
+      <li>Add, edit, duplicate or delete expenses, and organise them with categories, accounts, tags and notes.</li>
+      <li>Record a future payment and see it under Upcoming until it’s due.</li>
+      <li>Set a monthly spending limit and see how much is left. Spendra keeps totals separate by currency.</li>
+      <li>Find past purchases in searchable History and browse by date.</li>
+      <li>Protect access with Face ID or other device authentication, and create or restore JSON backups.</li>
     </ul>
     <p><strong>Spendra Pro</strong> is an optional upgrade — monthly, annual, or a one-time lifetime purchase — that unlocks:</p>
     <ul>
-      <li>Unlimited receipt scanning with Apple Vision (three useful scans are complimentary).</li>
-      <li>Full Insights — weekly, monthly and yearly periods, comparisons, charts and category drill-down.</li>
-      <li>Recurring expenses with automatic posting, subscription detection, price-change insights and renewal reminders.</li>
-      <li>CSV export for spreadsheet-ready records.</li>
-      <li>Quick add with Siri and App Intents, from the Mac menu bar, and on Apple Watch.</li>
+      <li>Scan receipts with Apple Vision and review the suggested details before saving. Your first three scans are free.</li>
+      <li>Schedule recurring expenses, track subscriptions and set renewal reminders.</li>
+      <li>Explore weekly, monthly and yearly spending in Insights, compare periods and export expenses to CSV.</li>
+      <li>Add an expense with Siri, from the Mac menu bar or on Apple Watch.</li>
     </ul>
     <p>Pricing and any eligible introductory offer are shown in the app before you buy, and Restore Purchases is available from the paywall and Settings. If Spendra Pro ever lapses, existing records remain visible and editable, and JSON backup remains free. CSV export requires Spendra Pro.</p>
     <p>Spendra syncs records through a private iCloud database. Apple Watch entries transfer to the paired iPhone through WatchConnectivity and then sync; availability depends on pairing and connection. Preferences remain device-local.</p>
@@ -67,14 +69,15 @@
 
   <section>
     <h2>Frequently asked questions</h2>
-    <details><summary>Is Spendra free?</summary><p>Yes. Spendra is free to use with no sign-in required — unlimited manual expense tracking, your dashboard, an overall monthly budget, versioned JSON backup and restore, and full access to delete your own data. An optional Spendra Pro upgrade (monthly, annual, or a one-time lifetime purchase) unlocks unlimited receipt scanning, full Insights, recurring automation, CSV export, and quick add with Siri and App Intents, from the Mac menu bar, and on Apple Watch. If Pro ever lapses, none of your existing data is deleted, hidden or locked.</p></details>
+    <details><summary>Is Spendra free?</summary><p>Yes. Spendra includes unlimited manual expense tracking, Spending and searchable History, monthly budgeting, and JSON backup and restore. Spendra Pro adds unlimited receipt scanning, full Insights, recurring automation, CSV export and quick add with Siri, from the Mac menu bar and on Apple Watch. Your existing expenses stay accessible if your subscription ends.</p></details>
     <details><summary>Do I need to create an account?</summary><p>No. Spendra has no sign-in or account requirement — sync relies on your existing iCloud account.</p></details>
     <details><summary>How does Spendra sync across my devices?</summary><p>Records are stored in a private iCloud database and synchronised automatically across your iPhone, iPad and Mac. Preferences and settings stay device-local.</p></details>
     <details><summary>Does Spendra connect to my bank?</summary><p>No. Spendra does not connect to bank accounts. You enter expenses manually or by scanning a receipt.</p></details>
+    <details><summary>Can I record a bill before it’s due?</summary><p>Yes. Enter the future payment date and the bill appears under Upcoming in Spending. It counts towards your spending when it’s due.</p></details>
     <details><summary>Can I track expenses in multiple currencies?</summary><p>Yes. Spendra supports the full ISO currency list. Each currency is reported separately — Spendra does not convert between currencies or provide exchange rates.</p></details>
     <details><summary>How does receipt scanning work?</summary><p>Choose a receipt image from your photo library on iPhone, iPad or Mac, or take a photo on a supported iPhone or iPad. Camera permission is needed only when taking a photo. Apple Vision processes the image on-device and suggests details you can review before saving. Three useful scans are complimentary; Spendra Pro removes the limit.</p></details>
     <details><summary>Can I use Spendra on Apple Watch?</summary><p>Yes, with Spendra Pro. A quick-add complication and app on Apple Watch let you log an expense from your wrist. Entries queue for delivery to your paired iPhone through WatchConnectivity and then sync through iCloud. Delivery can wait until connectivity is available; entries remain pending until the iPhone confirms they were saved.</p></details>
-    <details><summary>Can I automate recurring expenses?</summary><p>Yes, with Spendra Pro. It unlocks recurring-expense automation, subscription detection, price-change insights and renewal reminders. Viewing, editing and deleting existing data remains available if Pro lapses. Spendra currently supports one overall monthly budget rather than per-category budgets.</p></details>
+    <details><summary>Can I automate recurring expenses?</summary><p>Yes, with Spendra Pro. It unlocks recurring-expense automation, subscription detection, price-change insights and renewal reminders. You can still view, edit and delete existing records if your subscription ends.</p></details>
     <details><summary>Can I export my data?</summary><p>Yes. JSON backup is free on every plan, any time from Settings. CSV export is part of Spendra Pro.</p></details>
     <details><summary>How do I delete my data?</summary><p>You can delete individual records from within the app, or reset all records from Settings — this propagates the deletion across your synced devices. This is always available, regardless of plan.</p></details>
     <details><summary>Can I lock the app for privacy?</summary><p>Yes. Spendra supports a Face ID (or other device authentication) privacy lock that you can enable in Settings.</p></details>
