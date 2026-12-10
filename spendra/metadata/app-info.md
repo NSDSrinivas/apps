@@ -11,4 +11,4 @@
 
 Support contact is shared across all apps — see the root `support.html`, not this file.
 
-App name and subtitle are from the English (UK) 1.2 listing. The website labels the 1.2 artwork as a preview while the update is pending release.
+App name and subtitle are from the English (UK) listing. Promotional text and release notes are the English (UK) 1.3 listing. The website labels the 1.3 artwork (five-frame UK iPhone gallery) as a preview while the update is pending release; change it to the live release once 1.3 is on the App Store.

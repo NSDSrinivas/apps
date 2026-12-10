@@ -14,8 +14,10 @@
   A: Yes. Spendra supports the full ISO currency list. Each currency is reported separately — Spendra does not convert between currencies or provide exchange rates.
 - **Q: How does receipt scanning work?**
   A: Choose a receipt image from your photo library on iPhone, iPad or Mac, or take a photo on a supported iPhone or iPad. Camera permission is needed only when taking a photo. Apple Vision processes the image on-device and suggests details you can review before saving. Three useful scans are complimentary; Spendra Pro removes the limit.
+- **Q: How does dictation work?**
+  A: Choose Dictate beside Scan receipt when you add an expense, or Dictate expense when you edit one, and say something like “£4.50 on coffee yesterday”. Spendra asks for microphone access the first time, listens, and stops when you finish speaking. It then shows what it heard and lets you choose which details to apply, so nothing changes until you confirm and save. Speech is recognised on your device, and on supported devices Apple’s on-device Foundation Model can help pick out the title, merchant, date and category. Dictation is free and does not need Spendra Pro. It is available in English.
 - **Q: Can I use Spendra on Apple Watch?**
-  A: Yes, with Spendra Pro. A quick-add complication and app on Apple Watch let you log an expense from your wrist. Entries queue for delivery to your paired iPhone through WatchConnectivity and then sync through iCloud. Delivery can wait until connectivity is available; entries remain pending until the iPhone confirms they were saved.
+  A: Yes, with Spendra Pro. The Apple Watch app shows your budget, recent expenses and upcoming recurring bills. A quick-add complication and app let you log an expense from your wrist, entering an amount with the Digital Crown or dictating it. Entries queue for delivery to your paired iPhone through WatchConnectivity and then sync through iCloud. Delivery can wait until connectivity is available; entries remain pending until the iPhone confirms they were saved.
 - **Q: Can I automate recurring expenses?**
   A: Yes, with Spendra Pro. It unlocks recurring-expense automation, subscription detection, price-change insights and renewal reminders. You can still view, edit and delete existing records if your subscription ends.
 - **Q: Can I export my data?**
