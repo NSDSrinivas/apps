@@ -1,7 +1,7 @@
 # Terms of Use
 
 
-Last updated: 26 September 2026
+Last updated: 10 December 2026
 
 ## 1. Acceptance
 
@@ -25,7 +25,7 @@ Spendra's free tier includes unlimited manual expense tracking, your dashboard, 
 
 ## 4. Your data
 
-Your expense records, categories, accounts, budgets, recurring rules, templates, tags, and notes belong to you. They're stored in your own private iCloud account, not on a server we operate, and we don't access or receive them. You can export a copy (JSON, or CSV with Spendra Pro) or delete everything at any time from within the app. See the [Privacy Policy](privacy.html) for details on what the app accesses and why.
+Your expense records, categories, budgets, recurring rules, templates, tags, and notes belong to you. They're stored in your own private iCloud account, not on a server we operate, and we don't access or receive them. You can export a copy (JSON, or CSV with Spendra Pro) or delete everything at any time from within the app. See the [Privacy Policy](privacy.html) for details on what the app accesses and why.
 
 ## 5. Acceptable use
 
