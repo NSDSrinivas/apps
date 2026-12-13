@@ -26,3 +26,7 @@
   A: You can delete individual records from within the app, or reset all records from Settings — this propagates the deletion across your synced devices. This is always available, regardless of plan.
 - **Q: Can I lock the app for privacy?**
   A: Yes. Spendra supports a Face ID (or other device authentication) privacy lock that you can enable in Settings.
+- **Q: Why can’t I dictate an expense?**
+  A: In Add Expense on iPhone, iPad or Mac, leave Repeat off and choose Dictate. When editing, choose Dictate expense. Allow microphone access in system settings. If asked, choose Download English and wait for the speech model to finish downloading. Say one expense in English, such as “five pounds on coffee”. Choose Done, check the details and save. This feature is free. Siri quick entry and Apple Watch entry require Spendra Pro.
+- **Q: Why hasn’t my Watch expense appeared on my iPhone?**
+  A: Open Spendra on the paired iPhone and check the connection between devices. The watch can hold an expense until the phone receives it. Check History before entering it again. For other devices, check Settings > iCloud sync in Spendra and confirm that both devices use the same Apple Account.
