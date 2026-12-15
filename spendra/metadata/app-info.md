@@ -11,4 +11,4 @@
 
 Support contact is shared across all apps — see the root `support.html`, not this file.
 
-App name and subtitle are from the English (UK) listing. Promotional text and release notes are the English (UK) 1.3 listing. The website labels the 1.3 artwork (five-frame UK iPhone gallery) as a preview while the update is pending release; change it to the live release once 1.3 is on the App Store.
+The name and subtitle match the English (UK) listing. The 1.3 iOS and macOS listings were confirmed downloadable on 14 December 2026. The gallery uses the five English (UK) iPhone 18 Pro screenshots for 1.3.

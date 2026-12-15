@@ -1,13 +1,13 @@
 # FAQ
 
 - **Q: Is Spendra free?**
-  A: Yes. Spendra includes unlimited manual expense tracking, Spending and searchable History, monthly budgeting, and JSON backup and restore. Spendra Pro adds unlimited receipt scanning, full Insights, recurring automation, CSV export and quick add with Siri, from the Mac menu bar and on Apple Watch. Your existing expenses stay accessible if your subscription ends.
+  A: Yes. You can track unlimited expenses, use English dictation, set a monthly budget, search History and back up or restore your records in JSON. Your first three successful receipt scans are free. Spendra Pro adds unlimited scans, recurring bills, full Insights, CSV export and quick entry with Siri, the Mac menu bar or Apple Watch. Your records stay accessible if your subscription ends.
 - **Q: Do I need to create an account?**
   A: No. Spendra has no sign-in or account requirement — sync relies on your existing iCloud account.
 - **Q: How does Spendra sync across my devices?**
   A: Records are stored in a private iCloud database and synchronised automatically across your iPhone, iPad and Mac. Preferences and settings stay device-local.
 - **Q: Does Spendra connect to my bank?**
-  A: No. Spendra does not connect to bank accounts. You enter expenses manually or by scanning a receipt.
+  A: No. You can type an expense, dictate it in English or scan a receipt without linking a bank account.
 - **Q: Can I record a bill before it’s due?**
   A: Yes. Enter the future payment date and the bill appears under Upcoming in Spending. It counts towards your spending when it’s due.
 - **Q: Can I track expenses in multiple currencies?**
@@ -17,7 +17,7 @@
 - **Q: How does dictation work?**
   A: Choose Dictate beside Scan receipt when you add an expense, or Dictate expense when you edit one, and say something like “£4.50 on coffee yesterday”. Spendra asks for microphone access the first time, listens, and stops when you finish speaking. It then shows what it heard and lets you choose which details to apply, so nothing changes until you confirm and save. Speech is recognised on your device, and on supported devices Apple’s on-device Foundation Model can help pick out the title, merchant, date and category. Dictation is free and does not need Spendra Pro. It is available in English.
 - **Q: Can I use Spendra on Apple Watch?**
-  A: Yes, with Spendra Pro. The Apple Watch app shows your budget, recent expenses and upcoming recurring bills. A quick-add complication and app let you log an expense from your wrist, entering an amount with the Digital Crown or dictating it. Entries queue for delivery to your paired iPhone through WatchConnectivity and then sync through iCloud. Delivery can wait until connectivity is available; entries remain pending until the iPhone confirms they were saved.
+  A: Yes. With a paired iPhone, you can check your budget, recent expenses and upcoming bills for free. Watch face complications and Smart Stack widgets are free too. With Spendra Pro, use the Digital Crown, keypad or dictation to enter an expense. Review it before sending it to your iPhone. The watch keeps the entry until your phone confirms it was saved.
 - **Q: Can I automate recurring expenses?**
   A: Yes, with Spendra Pro. It unlocks recurring-expense automation, subscription detection, price-change insights and renewal reminders. You can still view, edit and delete existing records if your subscription ends.
 - **Q: Can I export my data?**
