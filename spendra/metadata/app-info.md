@@ -11,4 +11,4 @@
 
 Support contact is shared across all apps — see the root `support.html`, not this file.
 
-The name and subtitle match the English (UK) listing. The 1.3 iOS and macOS listings were confirmed downloadable on 14 December 2026. The gallery uses the five English (UK) iPhone 18 Pro screenshots for 1.3.
+The name and subtitle match the English (UK) listing. The 1.3 iOS and macOS listings were confirmed downloadable on 14 December 2026. The gallery uses all six UK iPhone Pocket Receipts images in upload order. Verify against `docs/release/APP_STORE_SCREENSHOT_LEDGER.md` (1.3, en-GB, APP_IPHONE_61) and `Screenshots/AppStoreGenerated/v1.3-release/en-GB/iphone-18-pro/` in Spendra. The hub uses the first two images.
