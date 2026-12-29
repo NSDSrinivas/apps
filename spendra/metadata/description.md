@@ -1,88 +1,88 @@
 # App Store description
 
-## iPhone and iPad · English (UK) · 1.3
+1.4 is live on iPhone and iPad. Mac 1.4 was in App Review on 29 December 2026. Version 1.4.1 is not released; its listing keeps the 1.4 description, and its What’s New reads “Bug fixes and performance improvements.”
+
+## iPhone and iPad · English (UK) · 1.4
 
 - **Promotional text** (170 chars, editable without review): How much is left after the weekend? Check your monthly budget, see which bills are coming up and follow a spending total down to the last coffee.
 - **Description:**
 
-“Five pounds on coffee.” That’s enough to start an expense in Spendra. Dictate in English, type the details or scan a receipt. Check the amount, date and category before you save.
+Spendra shows you where your money goes and what’s left in your monthly budget. Say “Five pounds on coffee”, scan a receipt or type in a purchase. No bank connection or sign-up required.
 
-What’s left this month?
-Set a monthly budget and see how much you’ve spent and how much is left. Enter a future payment to see it under Upcoming. It counts towards your spending when it’s due.
+Free with Spendra
+• Set a monthly budget and track unlimited expenses.
+• English dictation and receipt scanning run on your iPhone or iPad. Your first three successful scans are included.
+• See what you spend by category, with separate totals for each currency.
+• Find past purchases by merchant or amount.
+• Check your budget and upcoming bills on Apple Watch.
+• Lock Spendra and sync your records privately with iCloud.
 
-How much have you spent on coffee?
-Find one visit in History and see other expenses from the same café or category. Open a category in Spending to see the expenses behind its total.
-
-Travelling abroad?
-Keep expenses in their original currency. Switch between currencies in Spending to see separate totals without converting them.
-
-On Apple Watch, check your budget, recent expenses and upcoming bills from your wrist. Add a complication to your watch face or a widget to your Smart Stack.
-
-Your records stay yours
-Track unlimited expenses without linking a bank or creating a Spendra account. English dictation runs on your iPhone or iPad. Sync through your private iCloud database, lock the app with device authentication and save a backup you can restore.
-
-What’s included
-Manual entry, English dictation in the expense editor, monthly budgets and searchable History are free. Your first three successful receipt scans are included.
-
-With Spendra Pro
+Spendra Pro
+• Schedule recurring bills, spot subscription price changes and set renewal reminders.
+• Compare spending by week, month or year and export your expenses to CSV.
 • Scan unlimited receipts.
-• Schedule recurring bills, track subscriptions and set renewal reminders.
-• Compare weeks, months and years in Insights and export expenses to CSV.
-• Add expenses with Siri or on a paired Apple Watch.
+• Add expenses with Siri or from your paired Apple Watch.
 
-Choose a monthly or annual subscription or a one-time lifetime purchase. Restore purchases in Settings. Your records stay accessible if your subscription ends.
+Choose a monthly or annual subscription or a one-time lifetime purchase. Your records stay accessible if your subscription ends.
 
 Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
 
 - **Keywords** (100 chars, comma-separated, no spaces needed): spending,money,manager,receipt,scanner,voice,dictation,monthly,planner,recurring,cash,csv,organiser
 - **What's New / release notes for this version:**
 
-You can now dictate an expense in English on your iPhone or iPad. Try “Five pounds on coffee yesterday.” Review the suggested details, make any changes and save. It’s free and works on your device when you add or edit an expense.
+• Touch and hold the plus button or the Spendra app icon to scan a receipt or dictate an expense.
+• Choose which receipt details to use and confirm the currency when needed.
+• Spendra flags possible duplicates before you save a scanned expense.
+• Dictation now understands “last night” and “two days ago”.
+• Get category suggestions based on receipts and past purchases.
+• Edit titles directly on the expense form.
 
-• Find one expense in History and go straight to others from the same merchant or category.
-• Switch currencies from the Spending cards and see Health and Giving as separate groups in the breakdown.
-• Open a recurring bill in Spendra Pro to see the next payment, how much you’ve paid so far and each recorded payment. Edit a past payment without changing the schedule.
-• Check your budget, recent expenses and upcoming bills in the redesigned Apple Watch app, with complications and Smart Stack widgets.
-• With Spendra Pro on Apple Watch, enter an amount with the Digital Crown or keypad, or dictate an expense. Check the details before sending it to your iPhone.
-
-## Mac · English (UK) · 1.3
+## Mac · English (UK) · 1.4
 
 - **Promotional text** (170 chars, editable without review): What did you spend at your favourite café? Find one visit in History and see the others alongside it in a wider Mac window.
 - **Description:**
 
-“Five pounds on coffee.” That’s enough to start an expense in Spendra. Dictate in English, type the details or scan a receipt. Check the amount, date and category before you save.
+Spendra shows you where your money goes and what’s left in your monthly budget. Say “Five pounds on coffee”, scan a receipt or type in a purchase. No bank connection or sign-up required.
 
-What’s left this month?
-Set a monthly budget and see how much you’ve spent and how much is left. Enter a future payment to see it under Upcoming. It counts towards your spending when it’s due.
+Free with Spendra
+• Set a monthly budget and track unlimited expenses.
+• English dictation and receipt scanning run on your Mac. Your first three successful scans are included.
+• See what you spend by category, with separate totals for each currency.
+• Check upcoming payments and search your history by merchant or amount.
+• Lock Spendra and sync your records privately with iCloud.
 
-How much have you spent on coffee?
-Find one visit in History and see other expenses from the same café or category. In a wide window, read the details of one expense while keeping the rest of your list in view.
-
-Travelling abroad?
-Keep expenses in their original currency. Switch between currencies in Spending to see separate totals without converting them.
-
-Your records stay yours
-Track unlimited expenses without linking a bank or creating a Spendra account. English dictation runs on your Mac. Sync through your private iCloud database, lock the app with device authentication and save a backup you can restore.
-
-What’s included
-Manual entry, English dictation in the expense editor, monthly budgets and searchable History are free. Your first three successful receipt scans are included.
-
-With Spendra Pro
+Spendra Pro
+• Schedule recurring bills, spot subscription price changes and set renewal reminders.
+• Compare spending by week, month or year and export your expenses to CSV.
 • Scan unlimited receipts.
-• Schedule recurring bills, track subscriptions and set renewal reminders.
-• Compare weeks, months and years in Insights and export expenses to CSV.
-• Add expenses from the Mac menu bar or with Siri.
+• Add expenses with Siri or from the Mac menu bar.
 
-Choose a monthly or annual subscription or a one-time lifetime purchase. Restore purchases in Settings. Your records stay accessible if your subscription ends.
+Choose a monthly or annual subscription or a one-time lifetime purchase. Your records stay accessible if your subscription ends.
 
 Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
 
 - **Keywords** (100 chars, comma-separated, no spaces needed): spending,money,manager,receipt,scanner,voice,dictation,log,planner,recurring,menu,bar,csv,organiser
 - **What's New / release notes for this version:**
 
-You can now dictate an expense in English on your Mac. Try “Five pounds on coffee yesterday.” Review the suggested details, make any changes and save. It’s free and works on your device when you add or edit an expense.
+• Right-click the plus button to scan a receipt or dictate an expense.
+• Choose which receipt details to use and confirm the currency when needed.
+• Spendra flags possible duplicates before you save a scanned expense.
+• Dictation now understands “last night” and “two days ago”.
+• Get category suggestions based on receipts and past purchases.
+• Edit titles directly on the expense form.
 
-• Find one expense in History and go straight to others from the same merchant or category.
-• Switch currencies from the Spending cards and see Health and Giving as separate groups in the breakdown.
-• Open a recurring bill in Spendra Pro to see the next payment, how much you’ve paid so far and each recorded payment. Edit a past payment without changing the schedule.
-• In a wider Mac window, keep your History list in view while you check an expense alongside it.
+## Web page · What’s new
+
+**Version 1.4** · Out now on iPhone, iPad and Apple Watch. Coming soon to Mac.
+
+- Touch and hold the plus button or the Spendra app icon to scan a receipt or dictate. On Mac, right-click the plus button.
+- Choose which receipt details to use and get a warning about possible duplicates.
+- Get category suggestions based on receipts and past purchases.
+- Say “last night” or “two days ago” when you dictate.
+- Edit titles directly on the expense form.
+
+**Version 1.4.1** · Coming soon.
+
+- See a new expense drop into your recent list as your totals update.
+- Tap outside a tip to close it without opening what’s behind it.
+- Fixes for recurring bills, swiping back from Budget and iPad layouts.
