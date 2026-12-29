@@ -1,6 +1,6 @@
 # App Store description
 
-1.4 is live on iPhone and iPad. Mac 1.4 was in App Review on 29 December 2026. Version 1.4.1 is not released; its listing keeps the 1.4 description, and its What’s New reads “Bug fixes and performance improvements.”
+1.4 is live on iPhone and iPad. Mac 1.4 was in App Review on 29 December 2026. Version 1.4.1 is not released; its listing keeps the 1.4 description, and its What’s New reads “Bug fixes and performance improvements.” The page lists both versions for every platform ahead of release, as Srinivas asked on 29 December 2026.
 
 ## iPhone and iPad · English (UK) · 1.4
 
@@ -73,7 +73,7 @@ Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
 
 ## Web page · What’s new
 
-**Version 1.4** · Out now on iPhone, iPad and Apple Watch. Coming soon to Mac.
+**Version 1.4** · iPhone, iPad, Apple Watch and Mac
 
 - Touch and hold the plus button or the Spendra app icon to scan a receipt or dictate. On Mac, right-click the plus button.
 - Choose which receipt details to use and get a warning about possible duplicates.
@@ -81,7 +81,7 @@ Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
 - Say “last night” or “two days ago” when you dictate.
 - Edit titles directly on the expense form.
 
-**Version 1.4.1** · Coming soon.
+**Version 1.4.1** · iPhone, iPad, Apple Watch and Mac
 
 - See a new expense drop into your recent list as your totals update.
 - Tap outside a tip to close it without opening what’s behind it.
