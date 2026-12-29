@@ -1,6 +1,6 @@
 # App Store description
 
-1.4 is live on iPhone and iPad. Mac 1.4 was in App Review on 29 December 2026. Version 1.4.1 is not released; its listing keeps the 1.4 description, and its What’s New reads “Bug fixes and performance improvements.” The page lists both versions for every platform ahead of release, as Srinivas asked on 29 December 2026.
+1.4 is live on iPhone and iPad. Mac 1.4 was in App Review on 29 December 2026. Version 1.4.1 is not released; its listing keeps the 1.4 description, and its What’s New reads “Bug fixes and performance improvements.”
 
 ## iPhone and iPad · English (UK) · 1.4
 
@@ -71,18 +71,14 @@ Terms of Use: https://nsdsrinivas.github.io/apps/spendra/index.html#terms-of-use
 • Get category suggestions based on receipts and past purchases.
 • Edit titles directly on the expense form.
 
-## Web page · What’s new
+## Web page · About
 
-**Version 1.4** · iPhone, iPad, Apple Watch and Mac
+Type in a purchase, scan a receipt or say “Five pounds on coffee yesterday”. Spendra shows where your money goes and what’s left in your monthly budget. No bank connection or sign-up required.
 
-- Touch and hold the plus button or the Spendra app icon to scan a receipt or dictate. On Mac, right-click the plus button.
-- Choose which receipt details to use and get a warning about possible duplicates.
-- Get category suggestions based on receipts and past purchases.
-- Say “last night” or “two days ago” when you dictate.
-- Edit titles directly on the expense form.
-
-**Version 1.4.1** · iPhone, iPad, Apple Watch and Mac
-
-- See a new expense drop into your recent list as your totals update.
-- Tap outside a tip to close it without opening what’s behind it.
-- Fixes for recurring bills, swiping back from Budget and iPad layouts.
+- **Add expenses quickly.** Dictate in English or scan a receipt, all processed on your device. You can even say “last night” or “two days ago”.
+- **Check before you save.** Choose which receipt details to use, get category suggestions and see a warning about possible duplicates.
+- **Stay within budget.** Set a monthly budget and watch your totals update with each new expense.
+- **Plan for bills.** Schedule recurring payments, set renewal reminders and spot subscription price changes.
+- **Understand your spending.** See spending by category, compare weeks, months or years, and find any purchase by merchant or amount.
+- **Use it on all your devices.** Sync iPhone, iPad and Mac privately with iCloud. Add expenses from Apple Watch, with Siri or from the Mac menu bar.
+- **Keep control of your records.** Lock the app, save a backup or export to CSV. Each currency keeps its own totals.
