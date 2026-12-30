@@ -45,3 +45,7 @@ A clearer Home screen and more room to play.
 • iPhone Duo layouts keep questions and answer controls clear of the fold, with more balanced screen regions.
 • Compact gameplay keeps the keypad and Submit together, with refined Home and Results layouts on iPhone and iPad.
 • Daily Challenges use recent practice more consistently when choosing your next difficulty.
+
+- **Coming in version 2.0 (not yet released):**
+
+Learn how to calculate in your head with step-by-step lessons for addition, subtraction, multiplication, and division. See a worked example, try it with help, then answer fresh questions on your own. Learning is untimed and your place is saved. Follow a track from Warm-up to Focused and Challenge, take quick checks, revisit skills in a daily review, and try everyday questions. Warm-up lessons on every track are free, along with selected larger-number lessons, and learning never uses your free runs. Number Spark Pro will include every Learn lesson, at no extra cost for existing owners.

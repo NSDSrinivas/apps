@@ -6,6 +6,8 @@
   A: You get five free runs per local calendar day, shared across regular runs, Daily Challenges, catch-up, and replays. The allowance resets each day.
 - **Q: What does Number Spark Pro include?**
   A: The optional one-time purchase unlocks unlimited play and the Pleasant and Minimal themes. Vibrant is included with free play. There is no subscription; optional tips support development and do not unlock features.
+- **Q: What is coming in version 2.0?**
+  A: A new Learn tab with step-by-step mental math lessons, quick checks, daily reviews, and everyday questions. Warm-up lessons on every track are free. Number Spark Pro will include every Learn lesson, at no extra cost for existing owners. Learn progress stays on your device.
 - **Q: Do I need an account or internet connection?**
   A: No account is required for local gameplay, which works offline. Purchases, restoring purchases, and optional Game Center services use Apple services.
 - **Q: How do Sprint and Survival work?**
